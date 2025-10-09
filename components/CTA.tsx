@@ -23,9 +23,9 @@ export default function CTA() {
                     <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                   </Button>
                 </Link>
-                <Button size="lg" variant="outline" className="text-lg px-8 bg-background/50 backdrop-blur-sm">
+                {/* <Button size="lg" variant="outline" className="text-lg px-8 bg-background/50 backdrop-blur-sm">
                   Schedule Demo
-                </Button>
+                </Button> */}
               </div>
               <p className="text-sm text-muted-foreground mt-6">
                 No credit card required • Free forever • Setup in 2 minutes
